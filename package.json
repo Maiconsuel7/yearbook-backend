@@ -1,7 +1,7 @@
 {
-  "name": "26webm-yearbook-backend",
+  "name": "yearbook-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "API REST do Yearbook Digital — IFNMG Salinas 2026",
   "main": "index.js",
   "type": "module",
   "scripts": {
@@ -10,11 +10,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@arthurfporto.github.com:arthurfporto/26webm-yearbook-backend"
+    "url": "git+https://github.com/LucasDutraTorres/yearbook-backend.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LucasDutraTorres/yearbook-backend/issues"
+  },
+  "homepage": "https://github.com/LucasDutraTorres/yearbook-backend#readme",
   "dependencies": {
     "@prisma/client": "^6.19.3",
     "express": "^5.2.1"

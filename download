@@ -142,10 +142,7 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
 
-/generated/prisma
+# Environment variables
+.env
 
-<<<<<<< HEAD
-.vscode/
-=======
-.vscode
->>>>>>> feature/crud-alunos
+/generated/prisma
