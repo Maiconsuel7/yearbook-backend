@@ -1,20 +1,23 @@
 {
-  "name": "yearbook-backend",
+  "name": "26webm-yearbook-backend",
   "version": "1.0.0",
+  "description": "",
   "main": "index.js",
   "type": "module",
-  
-    "scripts": {
-      "start": "node index.js",
-      "dev": "nodemon index.js"
-},
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@arthurfporto.github.com:arthurfporto/26webm-yearbook-backend"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "@prisma/client": "^6.19.3",
-    "express": "^4.21.2"
+    "express": "^5.2.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.14",
