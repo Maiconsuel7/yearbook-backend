@@ -1,14 +1,18 @@
 // 1. Imports
+import 'dotenv/config'; 
 import express from 'express';
+import cors from 'cors'; 
 import logger from './middlewares/logger.js';
+import tratarErro from './middlewares/erro.js';
 import alunosRouter from './routes/alunos.js';
 import mensagensRouter from './routes/mensagens.js';
 
 // 2. Criar app e definir porta
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // 3. Middlewares globais (na ordem correta)
+app.use(cors());      
 app.use(express.json());    // parseia body JSON
 app.use(logger);            // registra log
 
@@ -23,6 +27,9 @@ app.get('/status', (req, res) => {
 
 app.use('/alunos', alunosRouter);
 app.use('/mensagens', mensagensRouter);
+
+// Middleware de erro — SEMPRE por último, depois das rotas
+app.use(tratarErro);
 
 // 5. Iniciar servidor localmente (Vercel ignora)
 if (process.env.VERCEL !== '1') {
